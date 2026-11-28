@@ -1,6 +1,6 @@
 # Hi, I'm Syed Al Mahadhi
 
-Cloud & DevOps engineer in Bengaluru, India. I have 8 years of experience in infrastructure operations (Linux, Windows, VMware) and I am moving into DevOps and cloud engineering.
+Systems engineer in Bengaluru, India with 8 years of experience in infrastructure operations (Linux, Windows, VMware). I work hands-on with AWS, Docker, Ansible and Bash/Python automation, handle P1/P2 production incidents, and focus on DevOps, reliability and automation.
 
 ## What I work with
 
@@ -12,6 +12,7 @@ Cloud & DevOps engineer in Bengaluru, India. I have 8 years of experience in inf
 | CI/CD | Jenkins, GitHub Actions, Git |
 | Scripting | Bash, Python |
 | Platforms | Linux, Windows Server, VMware vSphere |
+| Operations | ServiceNow, Confluence, incident management |
 
 ## What I'm doing now
 
