@@ -1,18 +1,18 @@
 # Hi, I'm Syed Al Mahadhi
 
-Systems engineer in Bengaluru, India with 8 years of experience in infrastructure operations (Linux, Windows, VMware). I work hands-on with AWS, Docker, Ansible and Bash/Python automation, handle P1/P2 production incidents, and focus on DevOps, reliability and automation.
+DevOps-focused systems engineer in Bengaluru, India. I work hands-on with AWS, Docker, Ansible, Bash and Python automation, plus Kubernetes, Terraform and Jenkins CI/CD labs. I handle P1/P2 production incidents and have 8 years of experience in Linux, Windows and VMware operations.
 
 ## What I work with
 
 | Area | Tools |
 |---|---|
-| Cloud | AWS (IAM, EC2, S3), Azure (VMs, AD) |
 | Containers | Docker, Kubernetes |
 | Infrastructure as code | Terraform, Ansible |
 | CI/CD | Jenkins, GitHub Actions, Git |
+| Cloud | AWS (IAM, EC2, S3), Azure (VMs, AD) |
 | Scripting | Bash, Python |
+| Operations | Incident management (P1/P2), ServiceNow, Confluence |
 | Platforms | Linux, Windows Server, VMware vSphere |
-| Operations | ServiceNow, Confluence, incident management |
 
 ## What I'm doing now
 
